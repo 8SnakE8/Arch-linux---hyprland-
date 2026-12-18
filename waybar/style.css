@@ -1,0 +1,68 @@
+@import "colors.css";
+
+
+window#waybar {
+    background-color: alpha(@on_secondary, 0.9);
+    font-family: 'JetBrainsMono Nerd Font';
+    font-size: 14px;
+}
+
+#network,
+#custom-info,
+#cava,
+#tooltip,
+#privacy,
+#custom-power,
+#battery,
+#pulseaudio,
+#tray,
+#temperature,
+#clock {
+    padding: 0px 10px;
+    color: @on_primary_container;
+}
+
+/* workspaces */
+#workspaces {
+    padding: 0px 0px;
+    margin: 2px;
+}
+
+#workspaces button {
+    border-radius: 0;
+    font-size: 14px;
+    padding: 1px 5px;
+    margin: 0px 0px;
+    min-width: 0px;
+    min-height: 0px;
+    color: @on_primary_container;
+}
+
+#workspaces button.active {
+    color: @on_secondary;
+    background-color: @primary;
+}
+
+
+/* temperature */
+#temperature.warning {
+    color: rgb(255, 174, 0);
+}
+
+#temperature.critical {
+    color: @error;
+}
+
+
+/* battery */
+#battery.warning {
+    color: rgb(255, 174, 0);
+}
+
+#battery.critical {
+    color: @error
+}
+
+#battery.charging {
+    color: #26A65B
+}

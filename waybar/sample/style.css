@@ -1,0 +1,55 @@
+@import "colors.css";
+
+window#waybar {
+    background-color: transparent;
+    font-family: 'JetBrainsMono Nerd Font';
+    font-size: 15px;
+}
+
+#custom-power,
+#battery,
+#pulseaudio,
+#network,
+#window,
+#backlight,
+#custom-notification,
+#tray,
+#temperature,
+#clock {
+    background-color: @on_primary; 
+    border-radius: 99px;
+    padding: 2px 15px;
+    margin: 2px 5px;
+    color: @on_primary_container;
+}
+
+
+#workspaces {
+    /*background-color: rgba(26, 26, 26, 0.5); */
+    /*background-color: alpha(@on_primary, 0.7);*/ 
+    background-color: @on_primary;
+    border-radius: 99px;
+    padding: 2px 5px;
+    margin: 2px 2px;
+    
+
+}
+
+
+#workspaces button {
+    border-radius: 99px;
+    padding: 0 8px;
+    margin: 2px 2px;
+    animation: gradient_f 20s ease-in infinite;
+    transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+    color: @outline;
+    box-shadow: none;
+}
+
+#workspaces button.active {
+    border-radius: 99px;
+    min-width: 1.5rem;
+    color: black;
+    background-color: @primary;
+}
+

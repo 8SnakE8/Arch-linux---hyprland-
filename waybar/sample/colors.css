@@ -1,0 +1,28 @@
+
+
+
+@define-color primary #b2d189;
+@define-color on_primary #203601;
+@define-color primary_container #354e15;
+@define-color on_primary_container #ceeda3;
+@define-color inverse_primary #4c662b;
+@define-color secondary #c0cbac;
+@define-color on_secondary #2a331e;
+@define-color secondary_container #404a33;
+@define-color on_secondary_container #dce7c7;
+@define-color tertiary #a0d0cb;
+@define-color on_tertiary #003734;
+@define-color tertiary_container #1f4e4b;
+@define-color on_tertiary_container #bcece7;
+@define-color error #ffb4ab;
+@define-color on_error #690005;
+@define-color surface #12140e;
+@define-color on_surface #e2e3d8;
+@define-color surface_variant #44483d;
+@define-color on_surface_variant #c5c8ba;
+@define-color outline #8f9285;
+@define-color outline_variant #44483d;
+@define-color background #12140e;
+@define-color on_background #e2e3d8;
+@define-color shadow #000000;
+@define-color scrim #000000;

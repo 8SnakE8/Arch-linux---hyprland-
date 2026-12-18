@@ -1,0 +1,28 @@
+return {
+  primary                = "#f6bc70",
+  on_primary             = "#462a00",
+  primary_container      = "#643f00",
+  on_primary_container   = "#ffddb6",
+  inverse_primary        = "#815512",
+  secondary              = "#dec2a2",
+  on_secondary           = "#3e2d16",
+  secondary_container    = "#57432b",
+  on_secondary_container = "#fbdebc",
+  tertiary               = "#bacd9f",
+  on_tertiary            = "#263514",
+  tertiary_container     = "#3c4c29",
+  on_tertiary_container  = "#d6e9ba",
+  error                  = "#ffb4ab",
+  on_error               = "#690005",
+  surface                = "#18120c",
+  on_surface             = "#ede0d4",
+  surface_variant        = "#4f4539",
+  on_surface_variant     = "#d3c4b4",
+  outline                = "#9c8e80",
+  outline_variant        = "#4f4539",
+  background             = "#18120c",
+  on_background          = "#ede0d4",
+  shadow                 = "#000000",
+  scrim                  = "#000000"
+
+}

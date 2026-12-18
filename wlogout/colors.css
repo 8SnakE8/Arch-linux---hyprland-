@@ -1,0 +1,30 @@
+/*
+* Css Colors
+* Generated with Matugen
+*/
+
+@define-color primary #f6bc70;
+@define-color on_primary #462a00;
+@define-color primary_container #643f00;
+@define-color on_primary_container #ffddb6;
+@define-color inverse_primary #815512;
+@define-color secondary #dec2a2;
+@define-color on_secondary #3e2d16;
+@define-color secondary_container #57432b;
+@define-color on_secondary_container #fbdebc;
+@define-color tertiary #bacd9f;
+@define-color on_tertiary #263514;
+@define-color tertiary_container #3c4c29;
+@define-color on_tertiary_container #d6e9ba;
+@define-color error #ffb4ab;
+@define-color on_error #690005;
+@define-color surface #18120c;
+@define-color on_surface #ede0d4;
+@define-color surface_variant #4f4539;
+@define-color on_surface_variant #d3c4b4;
+@define-color outline #9c8e80;
+@define-color outline_variant #4f4539;
+@define-color background #18120c;
+@define-color on_background #ede0d4;
+@define-color shadow #000000;
+@define-color scrim #000000;
